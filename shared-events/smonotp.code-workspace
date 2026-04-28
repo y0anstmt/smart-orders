@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../smonotp"
+		},
+		{
+			"path": "../notification-service"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "interactive"
+	}
+}
